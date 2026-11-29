@@ -28,6 +28,7 @@ internal fun Project.configureAndroidKotlin(
   with(extension) {
     namespace = androidConfig.nameSpace
     compileSdk = androidConfig.compileSdkVersion
+    compileSdkMinor = androidConfig.compileSdkVersionMinor
 
     defaultConfig.apply {
       minSdk = androidConfig.minSdkVersion
